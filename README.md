@@ -99,6 +99,7 @@ Evaluate clustering quality using metrics like silhouette score
 Build a simple dashboard to visualize user segments interactively
 
 📝 Conclusion
+
 This project successfully demonstrates the use of K-Means clustering to segment users based on physical activity and sleep patterns. It highlights how unsupervised learning can be applied in health and fitness applications to better understand user behavior and tailor recommendations.
 
 
